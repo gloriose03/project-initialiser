@@ -1,0 +1,17 @@
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Project data
+data/raw/**
+data/processed/**
+data/database/**
+
+# Preserve directory structure
+!data/**/
+!data/**/.gitkeep

@@ -1,0 +1,11 @@
+[project]
+name = "{{ project_name }}"
+version = "0.1.0"
+description = {{ project_description | tojson }}
+requires-python = "~={{ python_version }}.0"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest",
+]

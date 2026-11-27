@@ -1,0 +1,64 @@
+
+# {{ project_name }}
+
+{{ project_description }}
+
+## Overview
+
+A Retrieval-Augmented Generation (RAG) application
+for ingesting, processing, retrieving and generating
+answers from source documents.
+
+## Architecture
+
+```mermaid
+flowchart TD
+    A[Source Documents] --> B[Data Ingestion]
+    B --> C[Data Extraction]
+    C --> D[Data Processing]
+    D --> E[Storage and Indexing]
+    E --> F[Retrieval]
+    Q[User Query] --> F
+    F --> G[Answer Generation]
+    G --> H[Response with Citations]
+```
+
+## Project Structure
+
+| Directory | Purpose |
+|---|---|
+| data/raw/ | Original source documents |
+| data/processed/ | Extracted and processed data |
+| data/database/ | Local database storage |
+| src/ingestion/ | Data collection |
+| src/extraction/ | Document parsing |
+| src/database/ | Data storage and management |
+| src/rag/ | Embeddings, retrieval and generation |
+| notebooks/ | Exploration and experimentation |
+| tests/ | Automated testing |
+
+## Getting Started
+
+Install dependencies:
+
+    uv sync
+
+Run the application:
+
+    uv run python app.py
+
+Run tests:
+
+    uv run pytest
+
+## Development Roadmap
+
+- [ ] Project setup
+- [ ] Data ingestion
+- [ ] Data extraction
+- [ ] Data processing and storage
+- [ ] Embeddings and indexing
+- [ ] Retrieval
+- [ ] Answer generation
+- [ ] Application development
+- [ ] Testing and deployment
