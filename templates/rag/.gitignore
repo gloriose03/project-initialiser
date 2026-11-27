@@ -15,3 +15,19 @@ data/database/**
 # Preserve directory structure
 !data/**/
 !data/**/.gitkeep
+
+
+
+.idea/
+*.iml
+.DS_Store
+
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
