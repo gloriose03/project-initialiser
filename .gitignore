@@ -5,4 +5,20 @@ __pycache__/
 .DS_Store
 .env
 .env.*
-!.env.example
+!.env.example:wqq
+
+
+.idea/
+*.iml
+.DS_Store
+
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
